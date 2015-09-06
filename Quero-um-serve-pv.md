@@ -1,0 +1,1 @@
+Eu queria saber um ip para meu serve 
