@@ -1,1 +1,1 @@
-Welcome to the PocketMine-MP wiki!
+Welcome to the PocketMine-MP wiki! -
